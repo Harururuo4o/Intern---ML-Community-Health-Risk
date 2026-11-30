@@ -1,0 +1,125 @@
+[
+    {
+        "sample_index": 0,
+        "input_data": {
+            "age_at_screening": 41.0,
+            "prior_crisis_events_12mo": 8.0,
+            "phq2_score": 0.66,
+            "days_since_last_contact": 19.0,
+            "region": "Gulf Coast",
+            "housing_status": "transitional",
+            "substance_use_flag": "invalid",
+            "primary_support_type": "case_manager"
+        },
+        "status": "rejected",
+        "error": "substance_use_flag must contain True or False values"
+    },
+    {
+        "sample_index": 1,
+        "input_data": {
+            "age_at_screening": 89.0,
+            "prior_crisis_events_12mo": 9.0,
+            "phq2_score": null,
+            "days_since_last_contact": 730.0,
+            "region": "Gulf Coast",
+            "housing_status": "unstable_or_unhoused",
+            "substance_use_flag": true,
+            "primary_support_type": "family_only"
+        },
+        "prediction": "crisis",
+        "status": "processed",
+        "crisis_probability": 0.94,
+        "threshold": 0.3,
+        "shap_values": {
+            "age_at_screening": 0.16333143320560814,
+            "prior_crisis_events_12mo": 0.010207955827507468,
+            "phq2_score": -0.03915821360719893,
+            "days_since_last_contact": 0.1957588982434529,
+            "region": 0.0064805293798052945,
+            "housing_status": 0.08932668716289847,
+            "substance_use_flag": -0.01964414121470698,
+            "primary_support_type": 0.03348018433596627
+        }
+    },
+    {
+        "sample_index": 2,
+        "input_data": {
+            "age_at_screening": 68.0,
+            "prior_crisis_events_12mo": 1.0,
+            "phq2_score": 4.46,
+            "days_since_last_contact": 223.0,
+            "region": "Inland Valley",
+            "housing_status": null,
+            "substance_use_flag": true,
+            "primary_support_type": "case_manager"
+        },
+        "prediction": "no_crisis",
+        "status": "processed",
+        "crisis_probability": 0.01,
+        "threshold": 0.3,
+        "shap_values": {
+            "age_at_screening": -0.03865489910664378,
+            "prior_crisis_events_12mo": -0.09554819497529062,
+            "phq2_score": -0.08213037493892354,
+            "days_since_last_contact": -0.10772167995634431,
+            "region": -0.04061281910316791,
+            "housing_status": -0.054936584978919914,
+            "substance_use_flag": -0.028071351010365224,
+            "primary_support_type": -0.042540762597011415
+        }
+    },
+    {
+        "sample_index": 3,
+        "input_data": {
+            "age_at_screening": 72.0,
+            "prior_crisis_events_12mo": 5.0,
+            "phq2_score": 6.0,
+            "days_since_last_contact": 368.0,
+            "region": "Inland Valley",
+            "housing_status": null,
+            "substance_use_flag": true,
+            "primary_support_type": null
+        },
+        "prediction": "crisis",
+        "status": "processed",
+        "crisis_probability": 1.0,
+        "threshold": 0.3,
+        "shap_values": {
+            "age_at_screening": -0.0060544053846963795,
+            "prior_crisis_events_12mo": -0.04479888801233955,
+            "phq2_score": 0.5977322600494169,
+            "days_since_last_contact": -0.021619330855150096,
+            "region": 0.002297221715889289,
+            "housing_status": -0.029315984782997788,
+            "substance_use_flag": 0.013875000877765466,
+            "primary_support_type": -0.012332540274556335
+        }
+    },
+    {
+        "sample_index": 4,
+        "input_data": {
+            "age_at_screening": 74.0,
+            "prior_crisis_events_12mo": 0.0,
+            "phq2_score": 1.32,
+            "days_since_last_contact": 424.0,
+            "region": "Metro North",
+            "housing_status": "stable_housed",
+            "substance_use_flag": true,
+            "primary_support_type": "case_manager"
+        },
+        "prediction": "no_crisis",
+        "status": "processed",
+        "crisis_probability": 0.0,
+        "threshold": 0.3,
+        "shap_values": {
+            "age_at_screening": -0.04354607998824539,
+            "prior_crisis_events_12mo": -0.09756462810653775,
+            "phq2_score": -0.15736347744108103,
+            "days_since_last_contact": -0.06040355830429244,
+            "region": -0.017572176823627467,
+            "housing_status": -0.06761464330596498,
+            "substance_use_flag": -0.020020191096561172,
+            "primary_support_type": -0.03613191160035621
+        }
+    }
+]
